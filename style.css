@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-around;
+    background-color: lightblue;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    background-color: lightgray;
+    padding: 10px;
+    margin: 10px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+    }
+
+    .summary {
+        flex-direction: column;
+    }
+}
